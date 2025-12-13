@@ -47,9 +47,14 @@ const spotifyEmbedsTwo: spotifyEmbed[] = [
 
 const worksData = ref<WorkItem[]>([
   {
+    title: "恆昌科技",
+    text: "這份工作我擔任了資深前端技術主管的職缺，負責帶領團隊開發多個專案",
+    date: "2025/3 - 至今"
+  },
+  {
     title: "傑思數位",
     text: "這份工作我任職了全端工程師開發軟體與軟體串接硬體的功能",
-    date: "2024/3 - 至今"
+    date: "2024/3 - 2025/3"
   },
   {
     title: "享亦數位",
