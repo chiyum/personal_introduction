@@ -35,7 +35,7 @@ export default defineConfig(({ mode }) => {
       imagetools(),
       // Quasar 插件，用於支援 Quasar UI 元件庫
       quasar({
-        sassVariables: "src/quasar-variables.sass" // 自訂 Quasar Sass 變數
+        sassVariables: fileURLToPath(new URL("./src/quasar-variables.sass", import.meta.url)) // 自訂 Quasar Sass 變數
       }),
       /** 自動導入插件 */
       AutoImport({
